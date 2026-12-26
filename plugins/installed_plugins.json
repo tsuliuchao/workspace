@@ -1,0 +1,167 @@
+{
+  "version": 2,
+  "plugins": {
+    "security-plugin@security-plugin": [
+      {
+        "scope": "user",
+        "installPath": "/Users/admin/.claude/plugins/cache/security-plugin/security-plugin/1.1.3",
+        "version": "1.1.3",
+        "installedAt": "2026-05-22T10:37:00.430Z",
+        "lastUpdated": "2026-05-22T10:37:00.430Z",
+        "gitCommitSha": "bc7fa4bdfcf387fcec57d5489cb03583d513d0ff"
+      }
+    ],
+    "superpowers@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/admin/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.2",
+        "version": "7.0.2",
+        "installedAt": "2026-07-13T13:16:06.824Z",
+        "lastUpdated": "2026-11-19T03:30:19.062Z",
+        "gitCommitSha": "22f0b463e7a5e579904dd6211a520321035526f7"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/admin/workspace/cuishou-fd/new-repos/docs",
+        "installPath": "/Users/admin/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.2",
+        "version": "7.0.2",
+        "installedAt": "2026-09-30T08:42:21.760Z",
+        "lastUpdated": "2026-12-05T07:13:25.245Z",
+        "gitCommitSha": "22f0b463e7a5e579904dd6211a520321035526f7"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/admin/workspace/cuishou-fd/wind-tunnel-bc",
+        "installPath": "/Users/admin/.claude/plugins/cache/claude-plugins-official/superpowers/6.4.1",
+        "version": "6.4.1",
+        "installedAt": "2026-10-09T08:59:25.271Z",
+        "lastUpdated": "2026-10-10T03:56:14.309Z",
+        "gitCommitSha": "5bf4e78011075bcfc0dc295f0724994cd123ee71"
+      }
+    ],
+    "andrej-karpathy-skills@karpathy-skills": [
+      {
+        "scope": "user",
+        "installPath": "/Users/admin/.claude/plugins/cache/karpathy-skills/andrej-karpathy-skills/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-09-01T10:31:15.284Z",
+        "lastUpdated": "2026-09-01T10:31:15.284Z",
+        "gitCommitSha": "2c606141936f1eeef17fa3043a72095b4765b9c2"
+      }
+    ],
+    "my-skills@cc-skills-update": [
+      {
+        "scope": "user",
+        "installPath": "/Users/admin/.claude/plugins/cache/cc-skills-update/my-skills/0.1.5",
+        "version": "0.1.5",
+        "installedAt": "2026-11-07T11:13:31.350Z",
+        "lastUpdated": "2026-11-11T08:21:28.992Z",
+        "gitCommitSha": "96ce72839527c48e09555e63031723465cb79dde"
+      }
+    ],
+    "superpowers@superpowers-dev": [
+      {
+        "scope": "local",
+        "projectPath": "/Users/admin/workspace/cuishou-fd/wind-system/venturi",
+        "installPath": "/Users/admin/.claude/plugins/cache/superpowers-dev/superpowers/6.3.0",
+        "version": "6.3.0",
+        "installedAt": "2026-11-30T07:41:29.317Z",
+        "lastUpdated": "2026-11-30T07:41:29.317Z",
+        "gitCommitSha": "e76ae5059d259fecf784c429929c9987bbf5b3a0"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/admin/orca/workspaces/venturi/requirement-officer",
+        "installPath": "/Users/admin/.claude/plugins/cache/superpowers-dev/superpowers/6.3.0",
+        "version": "6.3.0",
+        "installedAt": "2026-11-30T07:42:52.706Z",
+        "lastUpdated": "2026-11-30T07:42:52.706Z",
+        "gitCommitSha": "e76ae5059d259fecf784c429929c9987bbf5b3a0"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/admin/orca/workspaces/venturi/contract-officer",
+        "installPath": "/Users/admin/.claude/plugins/cache/superpowers-dev/superpowers/6.3.0",
+        "version": "6.3.0",
+        "installedAt": "2026-11-30T14:02:05.706Z",
+        "lastUpdated": "2026-11-30T14:02:05.706Z",
+        "gitCommitSha": "e76ae5059d259fecf784c429929c9987bbf5b3a0"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/admin/orca/workspaces/venturi/frontend-officer",
+        "installPath": "/Users/admin/.claude/plugins/cache/superpowers-dev/superpowers/6.3.0",
+        "version": "6.3.0",
+        "installedAt": "2026-12-01T01:31:02.292Z",
+        "lastUpdated": "2026-12-01T01:31:02.292Z",
+        "gitCommitSha": "e76ae5059d259fecf784c429929c9987bbf5b3a0"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/admin/orca/workspaces/venturi/frontend-custno",
+        "installPath": "/Users/admin/.claude/plugins/cache/superpowers-dev/superpowers/6.3.0",
+        "version": "6.3.0",
+        "installedAt": "2026-12-01T06:53:46.322Z",
+        "lastUpdated": "2026-12-01T06:53:46.322Z",
+        "gitCommitSha": "e76ae5059d259fecf784c429929c9987bbf5b3a0"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/admin/orca/workspaces/venturi/backend-enumfields",
+        "installPath": "/Users/admin/.claude/plugins/cache/superpowers-dev/superpowers/6.3.0",
+        "version": "6.3.0",
+        "installedAt": "2026-12-02T01:53:54.560Z",
+        "lastUpdated": "2026-12-02T01:53:54.560Z",
+        "gitCommitSha": "e76ae5059d259fecf784c429929c9987bbf5b3a0"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/admin/orca/workspaces/venturi/frontend-enumfields",
+        "installPath": "/Users/admin/.claude/plugins/cache/superpowers-dev/superpowers/6.3.0",
+        "version": "6.3.0",
+        "installedAt": "2026-12-02T01:54:11.289Z",
+        "lastUpdated": "2026-12-02T01:54:11.289Z",
+        "gitCommitSha": "e76ae5059d259fecf784c429929c9987bbf5b3a0"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/admin/orca/workspaces/venturi/frontend-casesort",
+        "installPath": "/Users/admin/.claude/plugins/cache/superpowers-dev/superpowers/6.3.0",
+        "version": "6.3.0",
+        "installedAt": "2026-12-02T08:24:32.537Z",
+        "lastUpdated": "2026-12-02T08:24:32.537Z",
+        "gitCommitSha": "e76ae5059d259fecf784c429929c9987bbf5b3a0"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/admin/orca/workspaces/venturi/contract-survey",
+        "installPath": "/Users/admin/.claude/plugins/cache/superpowers-dev/superpowers/6.3.0",
+        "version": "6.3.0",
+        "installedAt": "2026-12-08T03:41:19.813Z",
+        "lastUpdated": "2026-12-08T03:41:19.813Z",
+        "gitCommitSha": "e76ae5059d259fecf784c429929c9987bbf5b3a0"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/admin/orca/workspaces/venturi/contract-u1-template",
+        "installPath": "/Users/admin/.claude/plugins/cache/superpowers-dev/superpowers/6.3.0",
+        "version": "6.3.0",
+        "installedAt": "2026-12-08T06:07:44.975Z",
+        "lastUpdated": "2026-12-08T06:07:44.975Z",
+        "gitCommitSha": "e76ae5059d259fecf784c429929c9987bbf5b3a0"
+      },
+      {
+        "scope": "user",
+        "installPath": "/Users/admin/.claude/plugins/cache/superpowers-dev/superpowers/6.3.0",
+        "version": "6.3.0",
+        "installedAt": "2026-12-17T06:11:20.211Z",
+        "lastUpdated": "2026-12-17T06:11:20.211Z",
+        "gitCommitSha": "cdf1a80566f0e9316bbbb8557fad5ba69cd1d71a",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./"
+        }
+      }
+    ]
+  }
+}

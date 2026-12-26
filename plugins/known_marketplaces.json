@@ -1,0 +1,50 @@
+{
+  "security-plugin": {
+    "source": {
+      "source": "git",
+      "url": "https://gitlab.daikuan.qihoo.net/service_security/security-plugin.git"
+    },
+    "installLocation": "/Users/admin/.claude/plugins/marketplaces/security-plugin",
+    "lastUpdated": "2026-05-22T10:34:07.127Z"
+  },
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "/Users/admin/.claude/plugins/marketplaces/claude-plugins-official",
+    "lastUpdated": "2026-12-26T04:35:27.306Z"
+  },
+  "karpathy-skills": {
+    "source": {
+      "source": "github",
+      "repo": "forrestchang/andrej-karpathy-skills"
+    },
+    "installLocation": "/Users/admin/.claude/plugins/marketplaces/karpathy-skills",
+    "lastUpdated": "2026-09-01T10:31:15.231Z"
+  },
+  "pm-skills": {
+    "source": {
+      "source": "github",
+      "repo": "phuryn/pm-skills"
+    },
+    "installLocation": "/Users/admin/.claude/plugins/marketplaces/pm-skills",
+    "lastUpdated": "2026-09-03T03:18:40.574Z"
+  },
+  "cc-skills-update": {
+    "source": {
+      "source": "directory",
+      "path": "/Users/admin/workspace/cc-skills-update"
+    },
+    "installLocation": "/Users/admin/workspace/cc-skills-update",
+    "lastUpdated": "2026-11-11T08:58:14.875Z"
+  },
+  "superpowers-dev": {
+    "source": {
+      "source": "directory",
+      "path": "/Users/admin/workspace/cuishou-fd/wind-system/domainpilot-skill"
+    },
+    "installLocation": "/Users/admin/workspace/cuishou-fd/wind-system/domainpilot-skill",
+    "lastUpdated": "2026-11-30T07:41:12.443Z"
+  }
+}
